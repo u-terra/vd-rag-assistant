@@ -1,0 +1,18 @@
+# Секреты и окружение
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Локальные базы RAG и кэш
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Прочее
+.pytest_cache/
+.DS_Store
